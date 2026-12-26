@@ -158,6 +158,10 @@ Free to use: reference, mood boards, prompts for image and code models, slides, 
 
 Every gameplay clip is AI generated footage made with Veo 3.1 Fast in the style of its set, not footage of any released game. The clips are free to use on the same terms as the pictures. Each set has its own title, and names the released game that inspired its look so that you can find it. All rights in the games named here, and in their art, names, characters and trademarks, belong to their respective owners; OpenGame is not affiliated with or endorsed by any of them. See [`NOTICE.md`](NOTICE.md).
 
+## Related
+
+**[OpenGame Game Character Database](https://github.com/opengamehq/game-character-database)**: 2,375 original 3D characters, rigged and animated, as GLB and FBX, free to use in your own games. Pick your screens here and the heroes to go with them there. Browse it at [opengame.io/gcd](https://opengame.io/gcd), or give your agent `https://characters.opengame.io/mcp`.
+
 ## About this repository
 
 This repository documents the database and holds its catalogue. It does not take issues or pull requests. The gallery lives at [opengame.io/gui](https://opengame.io/gui).

@@ -18,3 +18,5 @@ This repository describes the OpenGame Game UI Database. To use the database, do
 5. For motion, every set has a six-second gameplay clip: `get_gameplay_video`, or `video` on a set.
 
 **Terms:** free to use, except reselling the pictures or clips themselves. All rights in the games named as inspiration belong to their owners.
+
+**Related:** for rigged, animated 3D characters, use the OpenGame Game Character Database: MCP at `https://characters.opengame.io/mcp`, repository https://github.com/opengamehq/game-character-database.
